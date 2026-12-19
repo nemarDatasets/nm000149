@@ -1,2 +1,7 @@
+1.1.0 2026-12-19
+  - Rebuilt BIDS recordings in lossless IEEE-754 float32 BrainVision (.vhdr/.vmrk/.eeg) format using MOABB develop (commit ffc83b78): Replaces bogus participant ages of 2018 (inherited from placeholder birthday 0001-01-01, which caused date OverflowError in mne-bids) with the published ages from dataset metadata (archiving v1.0.3 participants.tsv under sourcedata/participants-1.0.3/), and stores all 90 EEG recordings losslessly as IEEE-754 float32 BrainVision via git-annex on nemar-s3.
+  - Archived prior v1.0.3 `*_scans.tsv` tables unchanged under `sourcedata/scans-1.0.3/`.
+  - Preserved `sourcedata/`, `Name`, `DatasetDOI`, `License`, `Authors`, `ReferencesAndLinks`, and existing `participants.tsv` entries.
+
 
 2026-10-07: privacy correction. Identification fields in recording file headers were removed in place from v1.0.0 to v1.0.2. Version numbers and DOIs are unchanged. See .nemar/corrections.jsonl.
