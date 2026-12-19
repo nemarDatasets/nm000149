@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "BNCI 2019-001 Motor Imagery dataset for Spinal Cord Injury patients",
-  "description": "EEG recordings from 10 persons with cervical spinal cord injury performing attempted arm and hand movements: hand open, palmar grasp, lateral grasp, pronation and supination. The data show that low-frequency time-domain EEG (movement-related cortical potentials) carries information that supports offline five-class decoding. An online proof-of-concept for self-paced movement detection is also included. The aim is to support neuroprosthetic control for upper limb and hand grasp restoration.",
-  "methods_description": "61-channel EEG plus 3 EOG channels were recorded at 256 Hz with g.tec active electrodes (10-5 montage, left earlobe reference, AFF2h ground). Participants attempted or executed cued movements over 9 runs, with 72 trials per class (360 trials in total). Preprocessing included bandpass and notch filtering, ICA-based artifact removal, common average referencing and trial rejection. Decoding used shrinkage LDA in 10x10-fold cross-validation.",
+  "description": "EEG recordings from 10 persons with cervical spinal cord injury performing attempted arm and hand movements (hand open, palmar grasp, lateral grasp, pronation, supination). Sixty-one EEG channels and 3 EOG channels were recorded at 256 Hz. The data show that low-frequency EEG (movement-related cortical potentials) can be decoded for offline five-class classification and for online self-paced movement detection, supporting neuroprosthetic control of the upper limb.",
+  "methods_description": "61-channel EEG plus 3 EOG channels were recorded with g.tec active electrodes at 256 Hz, referenced to the left earlobe, with a 0.01-100 Hz bandpass and 50 Hz notch. Each participant completed 9 runs totaling 360 cued trials, 72 per class. Preprocessing used ICA and artifact rejection, and classification used shrinkage LDA on 0.3-3 Hz filtered signals.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -35,9 +35,10 @@
       "term": "motor imagery"
     },
     {
-      "term": "Brain-Computer Interfaces",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D062207"
+      "term": "attempted movement"
+    },
+    {
+      "term": "brain-computer interface"
     },
     {
       "term": "movement-related cortical potentials"
@@ -81,18 +82,20 @@
     "eeg"
   ],
   "sizes": [
-    "4.51 GB (183 files)"
+    "6.09 GB (363 files)"
   ],
   "formats": [
-    ".bdf",
+    ".eeg",
     ".gdf",
     ".html",
     ".json",
     ".jsonl",
     ".md",
     ".tsv",
+    ".vhdr",
+    ".vmrk",
     ".yaml",
     ".yml"
   ],
-  "source_hash": "a02a0882b0ac76c7d14fd0301331774f72bc64b09e42579f342a5a373f0b7ce3"
+  "source_hash": "8a64eddf1ac591aba6bf70e4d9131aab667105a1a241e60dbb437668b90b3c2a"
 }
